@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Thai Duy
 
-<!--
-**MT1242/MT1242** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Developer specializing in **PHP, Laravel, and MySQL**
 
-Here are some ideas to get you started:
+🚰 Currently building a **Water Management System** with features including:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Customer Management
+* Water Meter Tracking
+* Consumption Monitoring
+* Billing & Invoice Generation
+* Notifications
+* Activity Logs
+* System Administration
+
+### 🛠 Technologies
+
+```text
+Backend     : PHP, Laravel, MySQL
+Frontend    : Blade, JavaScript, Tailwind CSS, Bootstrap
+Tools       : Git, GitHub, VS Code, phpMyAdmin
+Learning    : React.js, System Design
+```
+
+### 🎯 Goals
+
+* Become a Full-Stack Developer
+* Build scalable enterprise applications
+* Master Laravel ecosystem
+* Develop high-performance systems capable of handling large-scale data
+
+### 📫 Let's Connect
+
+Always interested in learning new technologies and building impactful software.
